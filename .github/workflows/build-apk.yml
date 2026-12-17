@@ -28,7 +28,7 @@ jobs:
         shell: bash
         run: |
           yes | sdkmanager --licenses > /dev/null || true
-          sdkmanager "platforms;android-37" "build-tools;37.0.0" "ndk;28.2.13676358"
+         sdkmanager "platforms;android-37.0" "build-tools;37.0.0" "ndk;28.2.13676358"
       - name: Use official Gradle repositories in CI
         shell: bash
         run: |
